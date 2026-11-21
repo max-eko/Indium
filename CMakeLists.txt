@@ -39,7 +39,6 @@ target_sources(Indium
     ${LIB_ROOT}/src/render/IRenderContext.cpp
     ${LIB_ROOT}/src/surface/platform/GLFWWindowImpl.cpp
     ${LIB_ROOT}/src/render/platform/vulkan/VkRenderContextImpl.cpp
-    ${LIB_ROOT}/src/render/platform/vulkan/util/VkDebugUtil.cpp
     ${LIB_ROOT}/src/render/IDevice.cpp
     ${LIB_ROOT}/src/render/platform/vulkan/VkDeviceImpl.cpp
   PRIVATE FILE_SET HEADERS
@@ -50,7 +49,6 @@ target_sources(Indium
     ${LIB_ROOT}/src/render/IRenderContext.h
     ${LIB_ROOT}/src/surface/platform/GLFWWindowImpl.h
     ${LIB_ROOT}/src/render/platform/vulkan/VkRenderContextImpl.h
-    ${LIB_ROOT}/src/render/platform/vulkan/util/VkDebugUtil.h
     ${LIB_ROOT}/src/render/IDevice.h
     ${LIB_ROOT}/src/render/platform/vulkan/VkDeviceImpl.h
 )

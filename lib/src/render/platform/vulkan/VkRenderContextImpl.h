@@ -19,6 +19,7 @@ private:
   inline static std::vector<char const*> m_ValidationLayers = {
     "VK_LAYER_KHRONOS_validation"
   };
+  VKAPI_ATTR static vk::Bool32 VKAPI_CALL debugCallback(vk::DebugUtilsMessageSeverityFlagBitsEXT severity, vk::DebugUtilsMessageTypeFlagsEXT type, const vk::DebugUtilsMessengerCallbackDataEXT * pCallbackData, void* pUserData);
  // Defaults to validation layers being enabled on a Debug build and disabled on a Release build
 #if !defined(NDEBUG) || defined(_DEBUG) || defined(DEBUG)
   inline static bool enableValidationLayers = true;

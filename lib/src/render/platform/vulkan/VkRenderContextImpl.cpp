@@ -4,7 +4,7 @@
 
 #include <vector>
 
-#include "util/VkDebugUtil.h"
+#include "logger/Logger.h"
 
 VkRenderContextImpl::VkRenderContextImpl(IRenderSurface& renderSurface) : m_RenderSurface(renderSurface), m_DebugMessenger(nullptr)
 {
@@ -92,4 +92,13 @@ void VkRenderContextImpl::getRequiredExtensions()
   enabledExtensions = std::vector(
     extensions, extensions + extensionCount
   );
+}
+
+VKAPI_ATTR vk::Bool32 VKAPI_CALL VkRenderContextImpl::debugCallback(vk::DebugUtilsMessageSeverityFlagBitsEXT severity, vk::DebugUtilsMessageTypeFlagsEXT type, const vk::DebugUtilsMessengerCallbackDataEXT * pCallbackData, void* pUserData)
+{
+  if (severity == vk::DebugUtilsMessageSeverityFlagBitsEXT::eWarning || severity == vk::DebugUtilsMessageSeverityFlagBitsEXT::eError)
+  {
+    logger::log("Validation layer: type " + vk::to_string(type) + " msg " + pCallbackData->pMessage, Status::ERR);
+  }
+  return vk::False;
 }
