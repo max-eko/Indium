@@ -1,3 +1,4 @@
+
 {
     "version": 6,
     "cmakeMinimumRequired": {
@@ -10,7 +11,7 @@
             "name": "x64-windows-debug",
             "displayName": "Windows Debug (x64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x64/debug",
             "architecture": {
                 "value": "x64",
                 "strategy": "external"
@@ -26,7 +27,7 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
-                "DCMAKE_TOOLCHAIN_FILE":"${sourceDir}/cmake/toolchain.cmake",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x64-windows-static",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
             }
@@ -35,7 +36,7 @@
             "name": "x64-windows-release",
             "displayName": "Windows Release (x64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x64/release",
             "architecture": {
                 "value": "x64",
                 "strategy": "external"
@@ -51,7 +52,7 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
-                "DCMAKE_TOOLCHAIN_FILE":"${sourceDir}/cmake/toolchain.cmake",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x64-windows-static",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
             }
@@ -60,7 +61,7 @@
             "name": "x86-windows-debug",
             "displayName": "Windows Debug (x86)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x86/debug",
             "architecture": {
                 "value": "x86",
                 "strategy": "external"
@@ -76,7 +77,7 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
-                "DCMAKE_TOOLCHAIN_FILE":"${sourceDir}/cmake/toolchain.cmake",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x86-windows-static",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
             }
@@ -85,7 +86,7 @@
             "name": "x86-windows-release",
             "displayName": "Windows Release (x86)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x86/release",
             "architecture": {
                 "value": "x86",
                 "strategy": "external"
@@ -101,21 +102,16 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
-                "DCMAKE_TOOLCHAIN_FILE":"${sourceDir}/cmake/toolchain.cmake",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x86-windows-static",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
-            },
-            "vendor": {
-                "microsoft.com/VisualStudioSettings/CMake/1.0": {
-                    "hostOS": ["Windows"]
-                }
             }
         },
         {
             "name": "arm64-windows-debug",
             "displayName": "Windows Debug (ARM64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build/${presetName}",
+            "binaryDir": "${sourceDir}/build/arm64/debug",
             "architecture": {
                 "value": "arm64",
                 "strategy": "external"
@@ -140,7 +136,7 @@
             "name": "arm64-windows-release",
             "displayName": "Windows Release (ARM64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build/${presetName}",
+            "binaryDir": "${sourceDir}/build/arm64/release",
             "architecture": {
                 "value": "arm64",
                 "strategy": "external"
@@ -159,18 +155,13 @@
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "arm64-windows-static",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
-            },
-            "vendor": {
-                "microsoft.com/VisualStudioSettings/CMake/1.0": {
-                    "hostOS": ["Windows"]
-                }
             }
         },
         {
             "name": "x64-linux-debug",
             "displayName": "Linux Debug (x64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x64/debug",
             "condition": {
                 "type": "equals",
                 "lhs": "${hostSystemName}",
@@ -187,7 +178,7 @@
             "name": "x64-linux-release",
             "displayName": "Linux Release (x64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/x64/release",
             "condition": {
                 "type": "equals",
                 "lhs": "${hostSystemName}",
@@ -204,7 +195,7 @@
             "name": "arm64-linux-debug",
             "displayName": "Linux Debug (ARM64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/arm64/debug",
             "condition": {
                 "type": "equals",
                 "lhs": "${hostSystemName}",
@@ -221,7 +212,7 @@
             "name": "arm64-linux-release",
             "displayName": "Linux Release (ARM64)",
             "generator": "Ninja",
-            "binaryDir": "${sourceDir}/build",
+            "binaryDir": "${sourceDir}/build/arm64/release",
             "condition": {
                 "type": "equals",
                 "lhs": "${hostSystemName}",
