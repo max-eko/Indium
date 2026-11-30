@@ -169,6 +169,8 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_C_COMPILER": "gcc",
+                "CMAKE_CXX_COMPILER": "g++",
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x64-linux",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
@@ -186,6 +188,8 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "gcc",
+                "CMAKE_CXX_COMPILER": "g++",
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "x64-linux",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
@@ -203,6 +207,8 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_C_COMPILER": "gcc",
+                "CMAKE_CXX_COMPILER": "g++",
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "arm64-linux",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
@@ -220,6 +226,8 @@
             },
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_C_COMPILER": "gcc",
+                "CMAKE_CXX_COMPILER": "g++",
                 "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/toolchain.cmake",
                 "VCPKG_TARGET_TRIPLET": "arm64-linux",
                 "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
