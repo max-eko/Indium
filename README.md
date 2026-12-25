@@ -6,7 +6,7 @@ to start with a OpenGL backend for the renderer.
   
 # Building  
   
-Indium requires Vulkan SDK version 1.4, `vcpkg`, CMake version 4.3, Ninja, and a
+Indium requires Vulkan SDK version 1.4, `vcpkg`, CMake version 3.25, Ninja, and a
 compiler supporting the C++ 20 standard to be installed for compilation.
 Currently, there are only presets (and a guide) for compiling Indium on Windows 
 with either a x86 or x64 CPU.  
