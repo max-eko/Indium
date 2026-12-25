@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 4.3)
+cmake_minimum_required(VERSION 3.25)
 
 # Automatically loads vcpkg setup when project() is called
 if(NOT DEFINED ENV{VCPKG_ROOT})
